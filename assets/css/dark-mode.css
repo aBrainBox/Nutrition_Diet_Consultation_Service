@@ -34,7 +34,7 @@
 }
 
 [data-theme="dark"] .bg-light-sage {
-    background-color: var(--dark-green) !important;
+    background-color: var(--warm-cream) !important;
 }
 
 [data-theme="dark"] p,
@@ -138,6 +138,14 @@
     color: #F4F7F3 !important;
 }
 
+[data-theme="dark"] .bg-dark-green {
+    background-color: var(--warm-cream) !important;
+}
+
+[data-theme="dark"] .final-cta {
+    background-color: var(--warm-cream) !important;
+}
+
 [data-theme="dark"] .form-control,
 [data-theme="dark"] .form-select {
     background-color: #101813 !important;
@@ -152,6 +160,12 @@
 
 [data-theme="dark"] .btn-primary {
     color: #F4F7F3 !important;
+}
+
+[data-theme="dark"] .btn-primary:focus,
+[data-theme="dark"] .btn-primary:active {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
 }
 
 [data-theme="dark"] a {

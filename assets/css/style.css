@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600&display=swap');
 
 :root {
     /* Primary Colors */
@@ -107,6 +107,16 @@ a:hover {
     color: var(--white);
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
+}
+
+.bg-dark-green .btn-primary:hover {
+    background-color: var(--white);
+    color: var(--dark-green);
+}
+
+.btn-primary:focus, .btn-primary:active {
+    outline: 2px solid var(--primary-green);
+    outline-offset: 2px;
 }
 
 .btn-outline {
