@@ -34,7 +34,7 @@
 }
 
 [data-theme="dark"] .bg-light-sage {
-    background-color: var(--warm-cream) !important;
+    background-color: var(--dark-green) !important;
 }
 
 [data-theme="dark"] p,
@@ -59,6 +59,17 @@
 
 [data-theme="dark"] .text-dark-green {
     color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .contact-card {
+    background: var(--warm-cream);
+    border-color: var(--border-color);
+}
+
+/* Dashboard icons white in dark mode */
+[data-theme="dark"] .dashboard-sidebar i,
+[data-theme="dark"] .dashboard-main i {
+    color: #fff !important;
 }
 
 [data-theme="dark"] .card-premium {
@@ -98,6 +109,10 @@
 
 [data-theme="dark"] .main-header {
     background: rgba(16, 24, 19, 0.95);
+}
+
+[data-theme="dark"] .final-cta h2 {
+    color: #fff !important;
 }
 
 [data-theme="dark"] .navbar-collapse {
